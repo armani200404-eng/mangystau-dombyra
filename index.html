@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Обучение игре на домбре в Мангистау. Индивидуальные занятия для детей и взрослых.">
+  <title>Mangystau Dombyra — обучение игре на домбре</title>
+  <style>
+    :root{--gold:#d8ad59;--cream:#f7f1e6;--ink:#11110f;--muted:#bdb5a7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:absolute;top:0;left:0;width:100%;z-index:2;border-bottom:1px solid #ffffff20}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-weight:800;letter-spacing:1.5px;color:var(--gold);font-size:19px}
+    .navlinks{display:flex;gap:25px;font-size:14px;color:#eee}
+    .navlinks a:hover{color:var(--gold)}
+    .hero{min-height:700px;display:flex;align-items:center;position:relative;overflow:hidden;
+      background:radial-gradient(ellipse at 75% 45%,#59401e 0%,#211b12 32%,#11110f 70%)}
+    .hero:after{content:"";position:absolute;right:5%;top:17%;width:310px;height:510px;border:2px solid #d8ad5940;border-radius:48% 48% 12% 12%;transform:rotate(17deg);box-shadow:0 0 70px #d8ad5918}
+    .hero:before{content:"♪";position:absolute;right:13%;top:27%;font-family:Georgia,serif;font-size:280px;color:#d8ad5920;transform:rotate(-12deg)}
+    .hero-content{position:relative;z-index:1;max-width:650px;padding:130px 0 80px}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+    h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .lead{max-width:540px;color:#ddd3c2;font-size:18px;margin-bottom:30px}
+    .btn{display:inline-block;background:var(--gold);color:#17130d;padding:14px 23px;border-radius:4px;font-weight:700;transition:.2s}
+    .btn:hover{background:#edc878;transform:translateY(-2px)}
+    .btn-outline{border:1px solid var(--gold);color:var(--gold);padding:13px 22px;border-radius:4px;display:inline-block;margin-left:10px}
+    section{padding:85px 0}
+    .section-kicker{color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold}
+    h2{font: bold clamp(30px,4vw,46px)/1.15 Georgia,serif;margin:10px 0 18px}
+    .intro{color:var(--muted);max-width:650px}
+    .about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .art-panel{min-height:350px;border:1px solid #d8ad5940;border-radius:8px;background:linear-gradient(145deg,#302719,#171510);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .art-panel:before{content:"ДОМБЫРА";font: bold 46px Georgia,serif;color:#d8ad5928;letter-spacing:7px;transform:rotate(-18deg)}
+    .art-panel:after{content:"";position:absolute;width:110px;height:260px;border:2px solid #d8ad5960;border-radius:50% 50% 12% 12%;transform:rotate(24deg)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+    .card{background:#1b1a16;border:1px solid #ffffff12;padding:27px;border-radius:7px}
+    .card .num{color:var(--gold);font:28px Georgia,serif}
+    .card h3{margin:12px 0 8px;font-size:19px}
+    .card p{color:var(--muted);font-size:14px;margin:0}
+    .dark-band{background:#191711;border-top:1px solid #ffffff10;border-bottom:1px solid #ffffff10}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+    .gallery-box{min-height:220px;border:1px dashed #d8ad5960;border-radius:7px;background:linear-gradient(135deg,#282219,#171510);display:flex;align-items:center;justify-content:center;text-align:center;color:#c9b991;padding:20px}
+    .video-box{aspect-ratio:16/9;background:#090908;border:1px solid #d8ad5940;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:20px}
+    .contact-card{background:#1b1a16;border:1px solid #d8ad5940;padding:30px;border-radius:8px}
+    label{display:block;margin:13px 0 6px;color:#ddd3c2;font-size:14px}
+    input,textarea{width:100%;padding:13px;background:#11110f;border:1px solid #4b4334;border-radius:4px;color:white;font:inherit}
+    input:focus,textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+    .contact-card button{border:0;cursor:pointer;font:inherit;width:100%;margin-top:18px}
+    .small{font-size:12px;color:#9c9588;margin-top:12px}
+    footer{padding:25px 0;color:#8f887c;font-size:13px;border-top:1px solid #ffffff15}
+    @media(max-width:760px){.navlinks{display:none}.hero{min-height:630px}.hero:after{right:-100px;opacity:.55}.hero:before{right:-30px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.btn-outline{margin:12px 0 0}.art-panel{min-height:240px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">MANGYSTAU DOMBYRA</a>
+  <div class="navlinks"><a href="#about">О нас</a><a href="#lessons">Обучение</a><a href="#media">Фото и видео</a><a href="#contact">Запись</a></div>
+</nav></div></header>
+
+<main>
+  <section class="hero">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Искусство • Традиции • Музыка</div>
+      <h1>Откройте для себя <span>домбру</span></h1>
+      <p class="lead">Научитесь играть на национальном инструменте Казахстана. Занятия для детей и взрослых — с нуля и для продолжающих.</p>
+      <a class="btn" href="#contact">Записаться на занятие</a>
+      <a class="btn-outline" href="#about">Подробнее</a>
+    </div></div>
+  </section>
+
+  <section id="about"><div class="wrap about-grid">
+    <div><div class="section-kicker">О нашей школе</div>
+      <h2>Сохраняем традиции — передаём искусство</h2>
+      <p class="intro">Мы проводим занятия по игре на домбре в Мангистау. Обучение проходит в понятной и доброжелательной атмосфере: шаг за шагом от первых звуков до любимых кюев и произведений.</p>
+      <p class="intro">Руководитель проекта организует работу, а преподаватель помогает ученикам освоить инструмент и почувствовать красоту казахской музыки.</p>
+    </div>
+    <div class="art-panel" aria-label="Декоративная иллюстрация домбры"></div>
+  </div></section>
+
+  <section id="lessons" class="dark-band"><div class="wrap">
+    <div class="section-kicker">Обучение</div><h2>Ваш путь в мир домбры</h2>
+    <p class="intro">Подберём подходящий темп занятий и поможем уверенно освоить основы игры.</p>
+    <div class="cards">
+      <article class="card"><div class="num">01</div><h3>Для начинающих</h3><p>Знакомство с домброй, правильная посадка, постановка рук и первые мелодии.</p></article>
+      <article class="card"><div class="num">02</div><h3>Для продолжающих</h3><p>Развитие техники, ритма, беглости и разучивание новых произведений.</p></article>
+      <article class="card"><div class="num">03</div><h3>Индивидуальный подход</h3><p>Занятия с учётом возраста, уровня подготовки и целей каждого ученика.</p></article>
+    </div>
+  </div></section>
+
+  <section id="media"><div class="wrap">
+    <div class="section-kicker">Наша атмосфера</div><h2>Фото и видео занятий</h2>
+    <p class="intro">Здесь можно разместить фотографии учеников, преподавателя и видео исполнения на домбре.</p>
+    <div class="gallery">
+      <div class="gallery-box">Добавьте фотографию занятия<br><span class="small">Например, photo1.jpg</span></div>
+      <div class="gallery-box">Добавьте фотографию домбры или преподавателя<br><span class="small">Например, photo2.jpg</span></div>
+    </div>
+    <div class="video-box" style="margin-top:18px">Добавьте видео выступления или урока<br><span class="small">Например, lesson.mp4</span></div>
+  </div></section>
+
+  <section id="contact" class="dark-band"><div class="wrap contact-grid">
+    <div><div class="section-kicker">Свяжитесь с нами</div><h2>Запишитесь на пробное занятие</h2>
+      <p class="intro">Оставьте имя и номер телефона. Заявка откроется в WhatsApp — просто нажмите «Отправить» в чате.</p>
+      <p><strong style="color:var(--gold)">WhatsApp:</strong> +7 777 920 3456</p>
+    </div>
+    <form class="contact-card" id="leadForm">
+      <label for="name">Ваше имя</label><input id="name" name="name" placeholder="Как к вам обращаться" required>
+      <label for="phone">Номер телефона</label><input id="phone" name="phone" type="tel" placeholder="+7 ..." required>
+      <label for="note">Комментарий (необязательно)</label><textarea id="note" name="note" rows="3" placeholder="Возраст ученика, удобное время и т.д."></textarea>
+      <button class="btn" type="submit">Отправить заявку в WhatsApp</button>
+      <div class="small">Нажимая кнопку, вы откроете WhatsApp с подготовленным сообщением.</div>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Mangystau Dombyra. Обучение игре на домбре.</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const note = document.getElementById('note').value.trim();
+    const message = `Здравствуйте! Хочу записаться на занятия по домбре.%0AИмя: ${encodeURIComponent(name)}%0AТелефон: ${encodeURIComponent(phone)}%0AКомментарий: ${encodeURIComponent(note || 'Нет')}`;
+    window.open('https://wa.me/77779203456?text=' + message, '_blank');
+  });
+</script>
+</body>
+</html>
